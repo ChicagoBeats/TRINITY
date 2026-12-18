@@ -15,6 +15,7 @@ public:
     void paint(juce::Graphics&) override;
     void resized() override;
     void tick(double t);
+    void updatePopupScale();   // keeps drop-down menus a fixed, readable on-screen size at any zoom
     void handleDrop(const juce::StringArray& files);
 
 private:
@@ -29,6 +30,9 @@ private:
     void updateLabels();
     void showPresetMenu();
     void showSampleMenu();
+    void universeChanged();
+    void randomizeUniverse();
+    void updateUniverseInfo();
 
     TrinityProcessor& proc;
     TrinityLookAndFeel& lnf;
@@ -43,6 +47,10 @@ private:
     std::unique_ptr<juce::AudioProcessorValueTreeState::ButtonAttachment> trackAtt;
     EnvelopeView filterEnv, ampEnv;
     juce::MidiKeyboardComponent keyboard;
+    juce::ComboBox uSource, uChar, uBeh, uSpace, uArt;
+    juce::Label uLbl[5], uInfo;
+    juce::TextButton uRandom { "RANDOMIZE" };
+    bool univBusy = false;
     std::unique_ptr<juce::FileChooser> chooser;
     std::vector<juce::File> menuFiles;
 };

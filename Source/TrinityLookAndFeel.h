@@ -5,6 +5,7 @@ class TrinityLookAndFeel : public juce::LookAndFeel_V4
 {
 public:
     float time = 0.f;
+    float popupFont = 22.f;   // menu text size in design units; the editor divides by the zoom so menus stay readable
     juce::Colour accent { 0xffc9d3e6 };
 
     TrinityLookAndFeel() { setAccent(accent); }
@@ -31,7 +32,7 @@ public:
 
     juce::Font getLabelFont(juce::Label&) override { return juce::Font(28.f); }
     juce::Font getComboBoxFont(juce::ComboBox&) override { return juce::Font(30.f); }
-    juce::Font getPopupMenuFont() override { return juce::Font(28.f); }
+    juce::Font getPopupMenuFont() override { return juce::Font(popupFont); }
     juce::Font getTextButtonFont(juce::TextButton&, int h) override { return juce::Font(juce::jmin(34.f, h * 0.45f), juce::Font::bold); }
 
     void drawRotarySlider(juce::Graphics& g, int x, int y, int w, int h, float pos, float a0, float a1, juce::Slider& s) override

@@ -9,3 +9,4 @@ struct Preset
 };
 
 std::vector<Preset> buildFactoryPresets();
+void appendUniverseXPresets(std::vector<Preset>& out);

@@ -11,7 +11,7 @@ TrinityPanel::TrinityPanel(TrinityProcessor& p, TrinityLookAndFeel& l)
       keyboard(p.keyboardState, MidiKeyboardComponent::horizontalKeyboard)
 {
     setSize(W, H);
-    pages.resize(7);
+    pages.resize(8);
     buildPage(0, { "cutoff", "reso", "aAtk", "aRel", "level", "chorusMix", "delayMix", "reverbMix" });
     buildPage(1, { "osc1Wave", "osc2Wave", "osc1Level", "osc2Level", "osc2Semi", "osc2Detune", "sampleLevel" });
     buildPage(2, { "transpose", "tune", "vibDepth", "vibRate", "velocity" });
@@ -20,8 +20,8 @@ TrinityPanel::TrinityPanel(TrinityProcessor& p, TrinityLookAndFeel& l)
     buildPage(5, { "chorusMix", "chorusRate", "delayMix", "delayTime", "delayFb", "reverbMix", "reverbSize", "eqLow", "eqHigh" });
     buildPage(6, { "skin", "shine" });
 
-    const char* names[7] = { "EASY", "OSC", "PITCH", "FILTER", "AMP", "FX", "SKIN" };
-    for (int i = 0; i < 7; ++i)
+    const char* names[8] = { "EASY", "OSC", "PITCH", "FILTER", "AMP", "FX", "SKIN", "UNIVERSE" };
+    for (int i = 0; i < 8; ++i)
     {
         auto* b = tabs.add(new TextButton(names[i]));
         b->setRadioGroupId(1001); b->setClickingTogglesState(true);
@@ -42,6 +42,31 @@ TrinityPanel::TrinityPanel(TrinityProcessor& p, TrinityLookAndFeel& l)
     addAndMakeVisible(filterEnv); addAndMakeVisible(ampEnv);
     keyboard.setAvailableRange(36, 96); keyboard.setKeyWidth(63.f); keyboard.setScrollButtonsVisible(false);
     addAndMakeVisible(keyboard);
+
+    {   // UNIVERSE page: 280 sources x character x motion x space x articulation
+        const char* ln[5] = { "SOUND SOURCE", "CHARACTER", "MOTION", "SPACE", "ARTICULATION" };
+        ComboBox* cb[5] = { &uSource, &uChar, &uBeh, &uSpace, &uArt };
+        int lastDept = -1; auto& src = Universe::sources();
+        for (size_t i = 0; i < src.size(); ++i)
+        {
+            if (src[i].dept != lastDept) { lastDept = src[i].dept; uSource.addSectionHeading(Universe::deptNames[lastDept]); }
+            uSource.addItem(src[i].name, (int) i + 1);
+        }
+        uChar.addItemList(Universe::characters, 1); uBeh.addItemList(Universe::behaviors, 1);
+        uSpace.addItemList(Universe::spaces, 1); uArt.addItemList(Universe::articulations, 1);
+        uSource.setSelectedId(proc.univSource + 1, dontSendNotification); uChar.setSelectedId(proc.univChar + 1, dontSendNotification);
+        uBeh.setSelectedId(proc.univBeh + 1, dontSendNotification); uSpace.setSelectedId(proc.univSpace + 1, dontSendNotification);
+        uArt.setSelectedId(proc.univArt + 1, dontSendNotification);
+        for (int k = 0; k < 5; ++k)
+        {
+            uLbl[k].setText(ln[k], dontSendNotification); uLbl[k].setJustificationType(Justification::centred);
+            addChildComponent(*cb[k]); addChildComponent(uLbl[k]);
+            cb[k]->onChange = [this] { universeChanged(); };
+        }
+        addChildComponent(uRandom); uRandom.onClick = [this] { randomizeUniverse(); };
+        uInfo.setJustificationType(Justification::topLeft); addChildComponent(uInfo);
+        updateUniverseInfo();
+    }
 
     showPage(0); updateLabels(); applySkinColours();
 }
@@ -91,6 +116,20 @@ void TrinityPanel::showPage(int index)
 void TrinityPanel::layoutPage()
 {
     if (pages.empty()) return;
+    const bool u = page == 7;
+    for (auto* c : { &uSource, &uChar, &uBeh, &uSpace, &uArt }) c->setVisible(u);
+    for (auto& l : uLbl) l.setVisible(u);
+    uRandom.setVisible(u); uInfo.setVisible(u);
+    if (u)
+    {
+        uLbl[0].setBounds(90, 286, 1360, 40);  uSource.setBounds(90, 330, 1360, 64);
+        uLbl[1].setBounds(90, 426, 430, 40);   uChar.setBounds(90, 470, 430, 64);
+        uLbl[2].setBounds(540, 426, 430, 40);  uBeh.setBounds(540, 470, 430, 64);
+        uLbl[3].setBounds(990, 426, 460, 40);  uSpace.setBounds(990, 470, 460, 64);
+        uLbl[4].setBounds(90, 566, 430, 40);   uArt.setBounds(90, 610, 430, 64);
+        uRandom.setBounds(540, 610, 430, 64);
+        uInfo.setBounds(90, 710, 1360, 180);
+    }
     auto& pg = pages[(size_t) page];
     int x = 90, y = 330;
     for (auto& c : pg.combos)
@@ -131,8 +170,40 @@ void TrinityPanel::applySkinColours()
 
 void TrinityPanel::updateLabels()
 {
-    presetBtn.setButtonText(proc.currentPreset >= 0 ? proc.presets[(size_t) proc.currentPreset].category + "  |  " + proc.presets[(size_t) proc.currentPreset].name : String("PRESETS"));
+    if (proc.univActive)
+        presetBtn.setButtonText("UNIVERSE  |  " + String(Universe::sources()[(size_t) proc.univSource].name));
+    else
+        presetBtn.setButtonText(proc.currentPreset >= 0 ? proc.presets[(size_t) proc.currentPreset].category + "  |  " + proc.presets[(size_t) proc.currentPreset].name : String("PRESETS"));
     sampleBtn.setButtonText(proc.currentSampleName.isNotEmpty() ? "ONE-SHOT: " + proc.currentSampleName : String("ONE-SHOTS  v"));
+}
+
+void TrinityPanel::updateUniverseInfo()
+{
+    auto& s = Universe::sources()[(size_t) proc.univSource];
+    uInfo.setText(String(Universe::deptNames[s.dept]) + "\n" + Universe::fidelityText(s.dept) + "\n"
+                  + String(Universe::totalCombinations) + " combinations (each also varied by seed " + String(proc.univSeed) + ")",
+                  dontSendNotification);
+}
+
+void TrinityPanel::universeChanged()
+{
+    if (univBusy) return;
+    proc.univSource = jmax(0, uSource.getSelectedId() - 1); proc.univChar = jmax(0, uChar.getSelectedId() - 1);
+    proc.univBeh = jmax(0, uBeh.getSelectedId() - 1); proc.univSpace = jmax(0, uSpace.getSelectedId() - 1);
+    proc.univArt = jmax(0, uArt.getSelectedId() - 1);
+    proc.applyUniverse(); updateUniverseInfo(); updateLabels();
+}
+
+void TrinityPanel::randomizeUniverse()
+{
+    auto& r = Random::getSystemRandom();
+    univBusy = true;
+    uSource.setSelectedId(r.nextInt((int) Universe::sources().size()) + 1, dontSendNotification);
+    uChar.setSelectedId(r.nextInt(10) + 1, dontSendNotification); uBeh.setSelectedId(r.nextInt(7) + 1, dontSendNotification);
+    uSpace.setSelectedId(r.nextInt(5) + 1, dontSendNotification); uArt.setSelectedId(r.nextInt(4) + 1, dontSendNotification);
+    proc.univSeed = r.nextInt(100000);
+    univBusy = false;
+    universeChanged();
 }
 
 void TrinityPanel::tick(double t)
@@ -163,8 +234,14 @@ void TrinityPanel::paint(Graphics& g)
     g.drawText("AMP EG", 1570, 595, 400, 34, Justification::centredLeft);
 }
 
+void TrinityPanel::updatePopupScale()
+{
+    lnf.popupFont = 22.f / jmax(0.1f, Component::getApproximateScaleFactorForComponent(this));
+}
+
 void TrinityPanel::showPresetMenu()
 {
+    updatePopupScale();
     PopupMenu m;
     std::map<String, std::map<String, PopupMenu>> groups;
     for (size_t i = 0; i < proc.presets.size(); ++i)
@@ -186,6 +263,7 @@ void TrinityPanel::showPresetMenu()
 
 void TrinityPanel::showSampleMenu()
 {
+    updatePopupScale();
     PopupMenu m;
     m.addItem(1, "Set one-shots folder...");
     m.addItem(2, "Rescan folder", proc.library.hasRoot());
@@ -274,6 +352,7 @@ void TrinityEditor::resized()
     proc.uiZoom = z;
     panel.setBounds(0, 0, TrinityPanel::W, TrinityPanel::H);
     panel.setTransform(AffineTransform::scale(z));
+    panel.updatePopupScale();
     zoomOut.setBounds(6, 6, 28, 24); zoomIn.setBounds(38, 6, 28, 24); zoomReset.setBounds(70, 6, 56, 24);
     zoomReset.setButtonText(String(roundToInt(z * 100.f)) + "%");
     resizer->setBounds(getWidth() - 22, getHeight() - 22, 22, 22);

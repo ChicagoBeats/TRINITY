@@ -1,4 +1,5 @@
 #include "Presets.h"
+#include "UniverseGenerator.h"
 using namespace juce;
 
 namespace
@@ -108,5 +109,7 @@ std::vector<Preset> buildFactoryPresets()
             p.values["chorusMix"]  = jlimit(0.f, 1.f, get("chorusMix", 0.f) + (r.nextFloat() - 0.5f) * 0.15f);
             out.push_back(std::move(p));
         }
+    appendUniverseXPresets(out);
+    Universe::appendCore(out);
     return out;
 }
