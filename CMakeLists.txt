@@ -22,7 +22,7 @@ juce_add_plugin(Trinity
 juce_generate_juce_header(Trinity)
 
 target_sources(Trinity PRIVATE
-    Source/Params.cpp Source/SampleLibrary.cpp Source/Presets.cpp
+    Source/Params.cpp Source/SampleLibrary.cpp Source/Presets.cpp Source/UniverseXPresets.cpp Source/UniverseGenerator.cpp Source/UniverseSources.cpp
     Source/PluginProcessor.cpp Source/SkinRenderer.cpp Source/PluginEditor.cpp)
 
 target_compile_definitions(Trinity PUBLIC
