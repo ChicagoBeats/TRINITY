@@ -1,0 +1,580 @@
+UNIVERSE X — UNIVERSAL SOUND CATEGORY & PRESET CATALOG
+Master sonic-description inventory for use with ANY synthesizer or sound-design instrument
+
+PURPOSE
+This catalog describes sounds by what the listener should hear—not by the particular synthesizer, plugin, oscillator type, brand, or software used to create them. It is intended to be reusable across every synthesizer the creator develops.
+
+A preset description defines:
+• Sonic identity: what the sound is.
+• Tonal character: warm, bright, dark, cold, rich, hollow, etc.
+• Texture: smooth, granular, metallic, airy, noisy, crystalline, organic, etc.
+• Motion: static, pulsing, fluttering, rippling, drifting, evolving, etc.
+• Pitch behavior: stable, bending, falling, rising, gliding, detuned, etc.
+• Dynamics and envelope: immediate, swelling, sustained, fading, dissolving, etc.
+• Space: intimate, distant, wide, cavernous, dry, enveloping, etc.
+• Intended use: playable instrument, pad, drone, transition, one-shot effect, evolving ambience, or other purpose.
+
+IMPORTANT CATALOG RULES
+1. A preset name must represent a distinct audible result, not a synonym or cosmetic rename.
+2. Character words are modifiers, not automatically separate presets. For example, Warm + Dreamy + Shimmering may be a transformation recipe applied to a piano, pad, choir, bass, or effect.
+3. Preserve source identity when applying transformations. A warm piano should still sound like a piano; a dark energy sweep should remain an energy sweep.
+4. Each preset description is a target sound specification. Different synthesizers may use different methods to realize the same target.
+5. Presets may be playable, sustained, one-shot, looping, generative, or evolving. State the intended behavior clearly.
+6. Space and atmospheric departments described as non-percussive must remain tonal/textural: no drum kits, kicks, snares, cymbals, claps, percussion loops, or disguised percussion.
+7. Synthetic energy and ray-like tonal effects are original sound-design effects, not literal weapon simulations.
+8. The catalog is expandable. New presets should be added as new audible identities, not by duplicating existing entries.
+
+============================================================
+A. CORE INSTRUMENT FAMILIES
+============================================================
+
+A1. PIANO, ELECTRIC KEYS & KEYBOARD SOUNDS
+• Midnight Felt Piano — A soft, close piano with muted hammer attack, rounded low mids, intimate body resonance, and a long gentle decay.
+• Deep Grand Piano — A full-bodied grand piano with weighty bass notes, rich natural harmonics, and a broad, realistic sustain.
+• Glass Grand — A piano tone with clear, bell-like upper partials, a crisp attack, and a luminous, glassy decay.
+• Velvet Rhodes — A warm electric-piano sound with rounded tine attack, smooth midrange, gentle tremolo, and soft harmonic bloom.
+• Golden Electric Piano — A bright but mellow electric piano with sweet bell overtones, warm body, and polished sustain.
+• Midnight Rhodes — A darker electric piano with subdued highs, deep chord body, and a slow, soulful tremolo.
+• Muted Soul Keys — Soft, rounded keyboard notes with a restrained transient, intimate midrange, and subtle vintage coloration.
+• Crystal FM Keys — A precise digital keyboard tone with shimmering metallic partials and a clean, bell-like decay.
+• Dream Memory Keys — A nostalgic, slightly softened keyboard sound with drifting modulation and a hazy reverberant tail.
+• Infinite Piano Atmosphere — Piano harmonics stretched into a sustained, evolving cloud that retains traces of the original note.
+• Prepared Resonance Piano — A piano-like source with unusual metallic, wooden, and inharmonic resonances.
+• Celestial Key Chimes — Soft pitched keyboard tones that bloom into airy, sparkling harmonic trails.
+
+A2. ORGAN & SUSTAINED KEYBOARDS
+• Warm Tonewheel Organ — A rounded, harmonically rich organ with smooth drawbar-like tone and steady sustain.
+• Cathedral Organ — A monumental sustained organ with layered harmonics and a vast reverberant space.
+• Glass Organ — A clear, pure organ tone with delicate upper harmonics and a cool, luminous quality.
+• Dark Drone Organ — A low, ominous sustained organ with slow harmonic movement and deep atmospheric weight.
+• Vintage Digital Organ — A stable, slightly nostalgic digital organ tone with clear upper partials.
+• Floating Organ Pad — An organ source softened into a wide, slowly evolving sustained texture.
+
+A3. SYNTH LEADS
+• Warm Analog Lead — A rounded monophonic lead with rich harmonics, gentle filter movement, and expressive glide.
+• Midnight Lead — A dark, focused lead with a strong midrange core and restrained high frequencies.
+• Glass Needle Lead — A bright, narrow, piercing lead with a clean attack and crystalline upper edge.
+• Velvet Solo Lead — A smooth, singing lead with softened transients and expressive pitch movement.
+• Liquid Glide Lead — A fluid lead whose pitch and tone bend continuously with elastic, sliding transitions.
+• Alien Formant Lead — A synthetic lead with vowel-like spectral movement and unfamiliar vocal resonances.
+• Solar Flare Lead — A radiant lead with bright harmonic expansion and a controlled, swelling intensity.
+• Fractured Digital Lead — A sharply articulated lead with unstable digital sidebands and controlled glitch-like motion.
+
+A4. PLUCKS, BELLS & MALLETS
+• Velvet Pluck — A rounded plucked tone with a soft transient and warm, short decay.
+• Crystal Bell — A clear bell tone with bright inharmonic partials and a long, sparkling tail.
+• Frozen Glass Mallet — A delicate struck tone with icy upper frequencies and brittle crystalline resonance.
+• Wooden Resonator — A hollow, woody struck tone with a compact attack and natural body resonance.
+• Metallic Halo Bell — A bell-like sound with layered metallic overtones and a slowly spreading shimmer.
+• Liquid Pluck — A soft plucked note whose resonance ripples and melts into a fluid tail.
+• Celestial Chime Cluster — Several related pitched chimes forming a gentle, suspended harmonic cloud.
+• Infinite Bell Bloom — A bell strike transformed into a sustained, evolving harmonic resonance.
+• Micro-Glitter Pluck — A delicate pluck surrounded by tiny, high-frequency spectral glints.
+• Deep Resonant Mallet — A low, rounded mallet tone with a strong body and lingering resonance.
+
+A5. STRINGS & BOWED SOUNDS
+• Warm Legato Strings — Smooth connected orchestral strings with rounded bow onset and rich sustained harmonics.
+• Velvet Cello — A close, mellow cello tone with warm low-mid body and expressive bow movement.
+• Deep Chamber Strings — A restrained ensemble with dark warmth, compact stereo image, and natural sustain.
+• Golden Ensemble — A luminous string ensemble with rich upper harmonics and a broad, polished blend.
+• Ethereal Harmonic Strings — Airy bowed harmonics with delicate high partials and a floating decay.
+• Frozen String Glass — Thin, icy string harmonics with a fragile, crystalline edge.
+• Trembling String Cloud — Sustained strings with fine quivering motion and gently unstable pitch.
+• Infinite Bow Texture — Bowed tones stretched into a slow, continuous, evolving atmosphere.
+• Dark Symphonic Layer — A deep orchestral string bed with dense low-mid harmonics and ominous movement.
+• Pizzicato Constellation — Distinct plucked-string notes arranged as a pitched, delicate repeating figure; not a drum loop.
+
+A6. BRASS, HORNS & WINDS
+• Warm French Horn — A rounded, mellow horn tone with a soft onset and rich midrange.
+• Velvet Brass Ensemble — A blended brass section with smooth attacks and a warm, cohesive body.
+• Muted Golden Trumpet — A focused muted trumpet sound with a soft metallic edge and expressive phrasing.
+• Deep Cinematic Horn — A low, monumental horn layer with slow bloom and broad harmonic weight.
+• Breathlike Flute — A soft flute tone with airy breath noise and a gentle, natural sustain.
+• Glass Piccolo — A bright, narrow flute register with a clear, crystalline upper edge.
+• Dark Bassoon Texture — A woody, reedy low wind tone with hollow resonance and a restrained attack.
+• Synthetic Wind Choir — Layered wind-like tones blended into a sustained, breath-shaped ensemble.
+• Alien Reed — A synthetic reed tone with shifting formants and unusual harmonic behavior.
+• Floating Pan-Flute Atmosphere — Soft, breathy pitched tones with spacious, gently overlapping tails.
+
+A7. GUITARS, PLUCKED STRINGS & ACOUSTIC SOURCES
+• Warm Nylon Guitar — A rounded nylon-string tone with soft attack and woody resonance.
+• Glass Acoustic Guitar — A clear acoustic pluck with bright string detail and a delicate body.
+• Velvet Electric Guitar — A smooth electric-guitar tone with softened pick attack and rich sustain.
+• Ambient Guitar Halo — A guitar note expanded into a wide, shimmering atmospheric tail.
+• Granular Guitar Memory — Guitar harmonics scattered into a slowly moving cloud while retaining recognizable traces of the source.
+• Prepared Guitar Resonance — An unusual guitar-like tone with metallic, muted, and inharmonic resonances.
+• Liquid Slide Guitar — A sustained guitar tone with fluid pitch slides and expressive transitions.
+
+A8. VOCALS, CHOIRS & FORMANT SOUNDS
+• Warm Human Choir — A blended choir with soft consonant edges, warm vowels, and natural harmonic richness.
+• Velvet Choir — A smooth, mellow choir pad with rounded vowels and a gentle sustained body.
+• Breathlike Choir — A quiet vocal texture emphasizing breath, air, and soft vowel resonance.
+• Golden Vocal Pad — Layered voices with luminous upper harmonics and a broad, glowing sustain.
+• Deep Cinematic Choir — A low, monumental choir with dark vowels and a long, spacious tail.
+• Celestial Wordless Choir — A nonverbal choir with open vowels, airy harmonics, and an ethereal sense of distance.
+• Alien Formant Choir — Synthetic vocal layers with shifting, unfamiliar vowel shapes and spectral movement.
+• Whisper Texture — A soft, close vocal-air texture without intelligible speech.
+• Vocal Harmonic Bloom — Sustained vocal harmonics that gradually expand into a bright, resonant cloud.
+• Synthetic Vowel Instrument — A playable formant sound that moves smoothly between vowel-like spectral shapes.
+• Vocoder Carrier Choir — A carrier tone shaped by vocal articulation to create intelligible or abstract vocoder textures.
+
+A9. BASS & LOW-FREQUENCY INSTRUMENTS
+• Deep Velvet Sub — A smooth, stable sub-bass with a rounded fundamental and minimal upper harmonics.
+• Warm Analog Sub — A full low-frequency tone with subtle analog-style harmonic richness.
+• Clean Foundation Sub — A controlled, phase-stable low fundamental designed to remain solid and centered.
+• Dark Reese Bass — A wide, detuned, harmonically dense bass with a dark, moving midrange.
+• Warm Reese Bass — A smoother Reese with softened upper harmonics and a rounded low-mid body.
+• Organic Five-String Bass — A playable low-B five-string bass character with realistic string response and controlled articulation.
+• Rounded P-Bass — A warm electric bass tone with a focused fundamental and familiar plucked body.
+• Velvet Upright Bass — A mellow upright bass character with woody resonance and a soft pluck.
+• Cinematic Gravity Bass — A sustained low-frequency layer that slowly swells with immense weight.
+• Subterranean Drone — A deep continuous bass atmosphere with restrained evolving harmonics.
+• Pitch-Dive Bass — A low tone that descends smoothly into a heavy sub-frequency endpoint.
+• Low-Frequency Bloom — A bass tone that gradually expands in level and harmonic density.
+• Harmonic Translation Bass — A sub-bass with carefully generated upper harmonics so its pitch remains perceptible on small speakers.
+• Braam — A monumental, dissonant low orchestral-synthetic blast with a forceful onset and long, dark harmonic decay.
+• Soft Hybrid Braam — A broad, low cinematic swell with softened attack and warm layered harmonics.
+• Non-Percussive Tonal Boom — A deep, pitched energy swell with a defined tonal center and no drum-like impact pattern.
+
+============================================================
+B. ATMOSPHERES, PADS, DRONES & ENVIRONMENTS
+============================================================
+
+B1. DREAM, AMBIENT & FLOATING
+• Dream Veil — A soft, slowly evolving pad with blurred harmonics and a gentle, floating stereo field.
+• Weightless Horizon — A sustained, airy atmosphere with little transient energy and a broad sense of distance.
+• Memory Bloom — A nostalgic pad with softened high frequencies, drifting pitch, and a slowly opening harmonic body.
+• Sleep Nebula — A quiet, diffuse ambient cloud with gentle movement and no rhythmic percussion.
+• Floating Glass — A bright, delicate sustained texture with clear upper partials and long crystalline tails.
+• Lush Horizon — A dense but smooth pad with layered harmonics and a wide, enveloping sustain.
+• Soft Suspended Chord — A gentle chord texture that hangs in space with slow, subtle changes.
+• Infinite Warmth — A mellow evolving atmosphere with rich harmonics, soft edges, and a long continuous tail.
+• Quiet Celestial Room — A delicate, spacious ambience built from soft pitched tones and distant resonance.
+• Deep Dream Current — A low, warm pad with slow internal motion and a floating upper layer.
+
+B2. DARK, MYSTERIOUS & OMINOUS
+• Dark Matter — A deep, restrained drone with slowly shifting low harmonics and an immense sense of space.
+• Ominous Velvet — A dark warm pad with smooth low-mid density and gradual harmonic tension.
+• Shadow Cathedral — A low sustained atmosphere with distant choir-like resonance and cavernous reflections.
+• Black Horizon — A broad, dark drone with sparse high-frequency details and slow spectral movement.
+• Hollow Presence — A hollow, resonant tone that seems to occupy a large empty space.
+• Subterranean Pressure — A deep low-frequency atmosphere with gradual pressure-like swells.
+• Haunting Distance — A thin, distant, spectral layer with unstable pitch and a long fading tail.
+• Cold Void — A sparse, icy drone with narrow harmonics and a nearly motionless atmosphere.
+• Foreboding Bloom — A slow-growing dark chord with increasing density and unresolved harmonic tension.
+• Midnight Atmosphere — A warm-dark sustained texture with soft movement and restrained brightness.
+
+B3. WARMTH & ORGANIC ATMOSPHERES
+• Golden Warmth — A rich, mellow atmosphere with smooth harmonics and a luminous upper layer.
+• Amber Velvet — A soft, rounded pad with dense warmth and no muddy low-frequency buildup.
+• Organic Breath — A slowly inhaling and exhaling texture with gentle spectral changes.
+• Tape Memory — A nostalgic sustained tone with subtle pitch drift and softened transients.
+• Soulful Haze — A warm, intimate pad with mellow harmonics and a gentle, hazy tail.
+• Liquid Amber — A fluid warm atmosphere with slow rippling resonance and elastic movement.
+• Woolen Cloud — A thick, soft texture with rounded edges and diffuse high-frequency detail.
+• Warm Crystal — A mellow core surrounded by clear, delicate upper harmonics.
+• Golden Chamber — A compact, intimate warm atmosphere with natural room-like resonance.
+• Vintage Digital Glow — A warm, nostalgic digital pad with stable pitch and softly shifting partials.
+
+B4. CELESTIAL, SACRED & MYSTICAL
+• Celestial Choir Field — A wide, wordless vocal-like atmosphere with luminous harmonics.
+• Sacred Resonance — A sustained, open harmonic structure with long, calm reverberation.
+• Astral Halo — A bright central tone surrounded by slowly orbiting spectral overtones.
+• Angelic Shimmer — A soft choir-like pad with delicate high-frequency sparkle.
+• Mystic Bell Field — Distant pitched bell resonances that overlap into a floating environment.
+• Heavenly Bloom — A gentle, luminous chord that slowly expands into a spacious harmonic cloud.
+• Ancient Monolith — A mysterious sustained resonance with deep fundamentals and sparse crystalline upper tones.
+• Astral Drift — A slowly moving tonal atmosphere with subtle pitch and stereo drift.
+• Ether Temple — A broad, airy pad with layered choir-like and bell-like partials.
+• Cosmic Liturgy — A solemn, spacious harmonic atmosphere with slow, monumental changes.
+
+B5. UNDERWATER, ARCTIC, NATURE & ENVIRONMENTAL
+• Underwater Cathedral — A muffled, resonant environment with low-pass distance, fluid echoes, and deep spaciousness.
+• Arctic Glass Field — A cold, brittle atmosphere with crystalline resonances and sparse drifting tones.
+• Frozen Lake — A quiet icy drone with thin high partials and slow, glacial movement.
+• Deep Ocean Pressure — A low, slowly swelling underwater ambience with distant resonant detail.
+• Polar Wind Harmonics — A tonal wind-like atmosphere with breathy noise and long, cold resonances.
+• Forest Mist — A soft ambient bed with airy layers and gentle, organic movement.
+• Distant Storm Field — A broad environmental atmosphere with low tonal pressure and distant shifting energy.
+• Volcanic Interior — A deep, rough, slowly churning tonal environment with hot, unstable harmonics.
+• Mineral Cavern — Hollow stone-like resonances with long reflections and a subterranean tone.
+• Liquid Current — A fluid, continuously shifting pitched texture suggesting water movement without literal splashing.
+
+============================================================
+C. SPACE, SCI-FI & DIMENSIONAL SOUND DESIGN
+============================================================
+
+C1. DEEP SPACE & COSMIC
+• Deep Space Monolith — A mysterious, slowly unfolding tonal sequence with hollow resonances and vast reverb.
+• PS2-Style Cosmic Startup — A short evolving ambient sequence of dark space, soft chimes, open harmonies, and a mysterious monolithic reveal; not a copied recording.
+• Cosmic Dust — Fine granular particles shimmer around a sustained harmonic bed.
+• Starfield Drift — Sparse, high pitched tones drift across a wide, quiet spatial field.
+• Nebula Choir — Airy, layered vocal-like tones floating inside a broad cosmic atmosphere.
+• Black Hole Halo — A deep drone with spiraling spectral motion and a slowly collapsing sense of pitch.
+• Gravity Well — A low resonant tone that bends downward while surrounding harmonics stretch and deepen.
+• Celestial Orbit — A sustained tone with slowly circling spectral components and subtle stereo motion.
+• Interstellar Transmission — Distant synthetic signals with scanning frequencies, unstable tuning, and radio-like filtering.
+• Quantum Mist — A diffuse, fragmented tonal cloud with small stochastic changes.
+• Cosmic Resonance Chamber — Long, inharmonic, bell-like resonances suspended in an immense space.
+• Frozen Constellation — Delicate high partials suspended almost motionlessly over a dark bed.
+
+C2. SPACE TRAVEL & DIMENSIONAL MOVEMENT
+• Warp Field — A rising tonal pressure that accelerates into a bright, stretched spectral passage.
+• Hyperspace Tunnel — Continuous harmonic movement that narrows, accelerates, and opens into a broad tail.
+• Wormhole Opening — A low-to-high spectral fold that widens into a resonant dimensional portal.
+• Dimensional Portal — A layered tonal swell with unstable overtones and a long spatial release.
+• Space Folding — Harmonics bend inward and reappear in a different spectral arrangement.
+• Time Dilation — A sustained tone whose internal motion slows and stretches while the source remains continuous.
+• Gravitational Slingshot — A pitch and spectral sweep that accelerates around a central resonant point.
+• Quantum Leap — A sudden but tonal shift between two spectral states with a short resonant transition.
+• Materialization Field — A diffuse texture gathers into a clear pitched tone.
+• Dissolution Field — A stable tone gradually fragments into fine spectral particles.
+• Dimensional Re-entry — A descending, dense harmonic sweep that resolves into a stable low tone.
+• Infinite Passage — A continuous evolving transition with no obvious start or end.
+
+C3. ALIEN SIGNALS & SYNTHETIC COMMUNICATION
+• Alien Beacon — A repeating tonal signal with unfamiliar intervals and slow spectral drift.
+• Frequency Scanner — A narrow resonant tone sweeping across a wide frequency range.
+• Signal Decoding — Fragmented synthetic tones that gradually align into a coherent pattern.
+• Unknown Transmission — A distant, filtered signal with unstable pitch and irregular gaps.
+• Synthetic Language — Formant-like syllabic textures without intelligible words.
+• Subspace Message — A deep carrier tone with faint, shifting high-frequency information.
+• Radio Ghost — A thin, noisy signal with drifting tuning and distant echoes.
+• Contact Sequence — A series of related tones that develop from sparse calls into a layered harmonic response.
+• Machine Intelligence Voice — A synthetic formant texture with precise, controlled vowel-like changes.
+• Alien Harmonic Map — A non-Western or unfamiliar interval pattern rendered as a sustained signal field.
+
+============================================================
+D. SYNTHETIC ENERGY & TONAL SOUND EFFECTS
+============================================================
+
+These are original synthesized effects for film, games, transitions, and sound design. They are not literal weapon recordings or weapon-operation simulations.
+
+D1. DARK & PULSING ENERGY
+• Dark Pulsing Energy — A deep ominous tonal body with repeating energy pulses, evolving harmonics, and a spacious tail.
+• Abyss Pulse — A low resonant pulse that swells and recedes with a dark spectral center.
+• Slow Energy Throb — A broad, slow pulse with soft edges and a heavy low-frequency foundation.
+• Rapid Plasma Pulse — A fast sequence of tonal oscillations with bright unstable harmonics.
+• Irregular Energy Heartbeat — Unevenly spaced tonal surges that feel organic and unpredictable.
+• Warm Synthetic Discharge — A rounded, warm tonal release with a brief harmonic flare and smooth decay.
+• Cold Energy Surge — A sharp, icy frequency rise that resolves into a thin crystalline tail.
+• Ominous Power Core — A sustained dark tone with periodic harmonic pressure waves.
+• Massive Frequency Surge — A wide, powerful tonal swell with deep fundamentals and expanding upper harmonics.
+• Dormant Reactor — A low, restrained hum with occasional internal harmonic movement.
+
+D2. BEAMS, STREAMS & TONAL SWEEPS
+• Crystalline Energy Beam — A focused bright tone with a narrow, piercing center and a shimmering tail.
+• Liquid Energy Stream — A continuous fluid tone with rippling pitch and smoothly changing harmonics.
+• Sustained Plasma Stream — A steady synthetic energy tone with controlled oscillation and spectral instability.
+• Descending Beam Trail — A bright tonal sweep that falls in pitch and dissolves into a low resonance.
+• Rising Frequency Lance — A narrow tone that climbs in pitch while increasing in brightness and intensity.
+• Passing Energy Sweep — A moving tonal band that approaches, crosses the stereo field, and recedes.
+• Doppler Energy Pass — A pitched synthetic source that changes pitch and brightness as it passes.
+• Harmonic Beam Split — A focused tone that separates into several related partials.
+• Spectral Arc — A curved frequency sweep with a resonant, glass-like endpoint.
+• Pulsing Energy Ribbon — A sustained tone with repeating amplitude and filter waves.
+
+D3. PLASMA, ELECTROMAGNETIC & FREQUENCY EFFECTS
+• Plasma Oscillation — Unstable, bright harmonics fluctuate around a strong tonal center.
+• Magnetic Field Pulse — A low-mid resonant pulse with metallic sidebands and slow oscillation.
+• Electromagnetic Bloom — A compact synthetic tone expands into a wide, shimmering spectral field.
+• Resonance Discharge — A sharp tonal excitation followed by layered metallic resonances.
+• Frequency Fracture — A stable tone splits into dissonant bands and gradually recombines.
+• Harmonic Overload — A tone accumulates dense upper harmonics before smoothly collapsing.
+• Spectral Flare — A brief luminous burst of upper partials with a controlled tonal decay.
+• Electric Field Drift — A sustained hum with slow frequency beating and subtle stereo movement.
+• Phase Collapse — Several detuned tones converge into a single unstable resonance.
+• Resonant Flux — A continuous changing tone with shifting resonant peaks and moving spectral emphasis.
+
+D4. POWER GENERATION & TRANSITIONS
+• Power Core Charging — A low hum gradually gains harmonic density and brightness.
+• Energy Accumulation — Layered tones build in pitch, intensity, and spectral complexity.
+• System Activation — A dormant tonal bed rises into a clear, stable synthetic state.
+• Controlled Overload — A dense, bright tone becomes unstable, then releases into a long tail.
+• Power Down Dissolve — A sustained tone loses harmonics and fades into a low residual hum.
+• Portal Ignition — A dark resonant swell opens into a bright, spacious tonal field.
+• Dimensional Shutdown — A broad atmosphere contracts into a narrow descending tone.
+• Energy Transfer — A tonal source moves from one spectral register to another with a fluid handoff.
+• Synthetic Impact Bloom — A pitched, non-percussive energy swell with a fast onset and resonant expansion.
+• Tonal Shockwave — A broad frequency wave expands outward from a central pitched event.
+
+============================================================
+E. MOTION, BEHAVIOR & SONIC TEXTURE PRESETS
+============================================================
+
+E1. MICRO-MOTION
+• Fluttering Glass — A sustained crystalline tone with rapid, delicate amplitude and pitch flutter.
+• Quivering Halo — A soft harmonic layer with fine trembling movement around a stable center.
+• Trembling Velvet — A warm sustained tone with subtle, irregular micro-modulation.
+• Flickering Harmonics — Upper partials appear and recede in small, rapid fluctuations.
+• Shivering Drone — A continuous low tone with a fine, cold vibratory movement.
+• Micro-Pulse Cloud — A sustained texture with tiny, closely spaced amplitude pulses.
+• Warbling Crystal — A bright resonant tone with smooth but noticeable pitch wavering.
+• Feathered Motion — A delicate airy texture with subtle, feather-like fluctuations.
+• Iridescent Tremolo — A sustained tone whose upper harmonics shimmer and fluctuate independently.
+
+E2. FLUID & ORGANIC MOTION
+• Liquid Ripple — A smooth tone with rolling resonant waves moving through its spectrum.
+• Melting Glass — A crystalline tone gradually softens, bends, and flows into a fluid resonance.
+• Elastic Harmonics — Harmonic bands stretch and contract as if the sound were elastic.
+• Breathing Pad — A sustained texture that slowly inhales and exhales in level and brightness.
+• Organic Pulse — A non-mechanical pulse with small timing and intensity variations.
+• Viscous Drift — A thick, slow-moving texture with smooth pitch and filter transitions.
+• Swirling Current — Several tonal layers circulate around one another with continuous motion.
+• Flowing Resonance — A sustained source whose resonant peaks travel smoothly over time.
+• Morphing Vapor — A diffuse sound that changes shape without a distinct rhythmic pulse.
+
+E3. MECHANICAL & SYNTHETIC MOTION
+• Magnetic Rotation — A stable tone with rotating sidebands and cyclical resonance.
+• Mechanical Hum — A steady synthetic hum with controlled harmonic vibration.
+• Synthetic Turbine — A pitched rotating tone that rises and falls smoothly in speed.
+• Digital Chatter — Rapid, irregular tonal fragments with a controlled stuttering rhythm.
+• Ratcheting Resonance — A pitched resonance that advances in small, stepped movements.
+• Servo Glide — A clean synthetic tone with precise acceleration and deceleration.
+• Robotic Formant Cycle — Repeating vowel-like spectral shapes with mechanical timing.
+• Circuit Flutter — A digital tone with rapid micro-gates and unstable sidebands.
+• Metallic Rotation — A hollow metallic resonance that circles through changing partials.
+
+E4. FRACTURED, GLITCHED & UNSTABLE
+• Fractured Halo — A sustained tone breaks into small spectral fragments while retaining a luminous center.
+• Corrupted Memory — A nostalgic digital texture with controlled degradation, pitch drift, and fragmented repeats.
+• Spectral Shatter — A harmonic source disperses into separated resonant bands.
+• Unstable Signal — A narrow synthetic signal with irregular tuning and noisy sidebands.
+• Chaotic Harmonic Cloud — Dense partials move unpredictably while remaining musically bounded.
+• Digital Mutation — A stable source changes spectral identity in irregular stages.
+• Granular Disintegration — A sustained tone breaks into grains that scatter and fade.
+• Phase Disturbance — A tone develops shifting phase relationships and moving comb-like coloration.
+• Stochastic Drift — A sound evolves through controlled random changes in pitch, spectrum, and amplitude.
+• Frozen Fragment — A captured spectral moment repeats as a static but textured fragment.
+
+E5. RESONANCE & MATERIAL CHARACTER
+• Chrome Resonance — A bright, polished metallic tone with long, smooth partials.
+• Bronze Bell Body — A warm metallic resonance with dense inharmonic overtones.
+• Copper Harmonics — A mellow, slightly nasal metallic tone with a warm midrange.
+• Quartz Ring — A clear crystalline resonance with a stable pitch and delicate high partials.
+• Hollow Tube — A focused, tubular resonance with a strong formant-like body.
+• Wooden Body — A compact, woody tone with rounded resonant modes.
+• Stone Chamber — A low, hollow resonance with long, dark reflections.
+• Glass Singing — A sustained glass-like tone with clean, narrow resonant peaks.
+• Porcelain Chime — A delicate, brittle struck resonance with a soft upper edge.
+• Carbon Fiber Resonator — A dry, rigid synthetic resonance with a focused, composite-like character.
+
+============================================================
+F. GRANULAR, SPECTRAL & EXPERIMENTAL SOUND DESIGN
+============================================================
+
+F1. GRANULAR
+• Dream Granules — Fine grains form a soft, evolving ambient cloud.
+• Lush Grain Field — Dense overlapping grains create a smooth, sustained texture.
+• Reverse Grain Bloom — Reversed grains gather into a swelling, luminous tone.
+• Granular Choir — Vocal-like source grains form a wide, evolving harmonic bed.
+• Granular Piano Memory — Piano fragments scatter and recombine into a recognizable but transformed atmosphere.
+• Frozen Grain Crystal — A captured moment becomes a delicate, suspended granular texture.
+• Grain Spiral — Grains move through a spiraling pitch and stereo trajectory.
+• Harmonic Grain Cloud — Grains are organized around a stable harmonic series.
+• Granular Rainfall of Tones — Many small pitched grains fall through a defined register; this is tonal texture, not percussion.
+• Infinite Grain Feedback — Grain clouds feed back into themselves to create a continuous evolving texture.
+
+F2. SPECTRAL & RESYNTHESIS
+• Spectral Freeze — A captured spectrum sustains as a frozen harmonic image.
+• Spectral Blur — A source's partials smear into a soft, continuous spectral field.
+• Spectral Smear — Harmonic energy stretches over time, producing a hazy, lingering texture.
+• Spectral Shift — The source's frequency components move independently to create a transformed tonal identity.
+• Spectral Mirror — Frequency content is reflected around a chosen spectral center.
+• Harmonic Rebuild — A source is reconstructed from selected harmonic components.
+• Inharmonic Bloom — A tone expands into non-harmonically related resonances.
+• Formant Cloud — Vocal-like resonant bands drift through a sustained texture.
+• Spectral Dissolve — A clear tone gradually loses definition and disperses into spectral haze.
+• Spectral Constellation — Selected partials remain as separate, slowly moving tonal points.
+
+F3. ADDITIVE, FM, WAVETABLE & SYNTHESIS-NEUTRAL TARGETS
+• Pure Sine Foundation — A clean fundamental with almost no upper harmonics.
+• Harmonic Stack — A rich tone made from clearly related partials with controllable spectral balance.
+• Inharmonic Stack — A complex tone with non-integer partial relationships and metallic character.
+• FM Glass — A bright, bell-like tone with precise sidebands and a long decay.
+• FM Brass Bloom — A harmonically rich synthetic brass tone with a strong, rounded body.
+• Wavetable Morph — A playable tone whose waveform character evolves continuously across a table.
+• Vector Color Shift — A sound that morphs between multiple tonal sources with smooth spectral transitions.
+• Phase Distortion Edge — A bright, focused tone with sharp, changing harmonic structure.
+• Wavefolded Warmth — A dense but rounded tone with folded harmonics and controlled saturation.
+• Chaotic Oscillator — A pitched source with bounded nonlinear movement and evolving timbre.
+
+============================================================
+G. CINEMATIC, GAME & STORYTELLING SOUND DESIGN
+============================================================
+
+G1. CINEMATIC TONAL TEXTURES
+• Monumental Rise — A long tonal swell that increases in density, brightness, and scale.
+• Suspense Undercurrent — A quiet low drone with subtle unresolved harmonic movement.
+• Emotional Reveal — A warm chordal bloom that opens into a wide, luminous tail.
+• Dark Revelation — A deep ominous swell with a gradual reveal of dissonant upper harmonics.
+• Heroic Horizon — A broad, uplifting sustained tone with a strong harmonic center.
+• Tragic Memory — A fragile, melancholic texture with soft pitch drift and a long fading tail.
+• Vast Arrival — A distant harmonic field grows into a full, spacious tonal presence.
+• Unanswered Question — A suspended, unresolved chord with slowly shifting inner voices.
+• Final Dissolve — A layered tonal scene gradually loses its high harmonics and fades into silence.
+• Infinite End Scene — A continuous, slowly evolving atmosphere designed to sustain without an obvious loop point.
+
+G2. TRANSITIONS & MOVING OBJECTS
+• Reverse Bloom — A reversed tonal swell that gathers toward a clear endpoint.
+• Spectral Whoosh — A smooth broadband-to-tonal sweep with a pitched center and controlled tail.
+• Crystal Flyby — A bright pitched source passes across the stereo field with Doppler-like pitch movement.
+• Deep Passby — A low resonant tone approaches, passes, and recedes.
+• Dimensional Sweep — A frequency sweep that bends through several spectral regions.
+• Time Stretch Transition — A tonal fragment lengthens into a broad evolving bridge.
+• Reverse-to-Forward Morph — A reversed texture resolves into a forward sustained tone.
+• Ascending Portal Sweep — A rising harmonic sweep that opens into a wide resonant space.
+• Descending Memory Trail — A falling pitched texture with soft echoes and a fading upper layer.
+• Seamless Atmosphere Bridge — A continuous texture designed to connect two scenes without a hard transition.
+
+G3. CREATURE, BIOLOGICAL & SUPERNATURAL
+• Ancient Creature Breath — A deep, slow, layered breathing texture with organic noise and resonant body.
+• Alien Vocalization — An invented nonverbal vocal sound with unfamiliar formants and pitch motion.
+• Biomechanical Pulse — A hybrid organic/mechanical tone with cyclical movement and resonant texture.
+• Spectral Presence — A distant, airy, unstable tone suggesting an unseen presence.
+• Ghostly Whisper Field — Soft breath-like textures and thin, shifting resonances without intelligible speech.
+• Transformation Morph — A sound that changes from one recognizable tonal identity into another.
+• Mystic Spell Bloom — A bright, layered tonal effect that expands into a shimmering tail.
+• Enchantment Ring — A delicate resonant tone with slowly orbiting upper partials.
+• Supernatural Descent — A dark falling pitch texture with spectral trails.
+• Ancient Artifact Resonance — A hollow, metallic, inharmonic tone with a long mysterious decay.
+
+G4. ENVIRONMENTAL & INDUSTRIAL
+• Generator Room Tone — A low mechanical hum with stable tonal components and subtle vibration.
+• Turbine Interior — A layered rotating tone with gradual speed changes and resonant body.
+• Magnetic Machinery — A synthetic mechanical atmosphere with humming fields and metallic sidebands.
+• Spacecraft Interior — A restrained electronic ambience with steady hums, filtered signals, and distant system tones.
+• Industrial Resonance Hall — A broad mechanical drone with long metallic reflections.
+• Electrical Grid — Interwoven hums and frequency components with subtle fluctuations.
+• Wind Through Structure — A breathy tonal noise moving through hollow resonances.
+• Ice Cavern Resonance — A cold, hollow environment with brittle high reflections.
+• Deep Geological Pressure — A low continuous drone with slow, heavy spectral changes.
+• Abstract Weather Field — A nonliteral environmental texture shaped from noise, pitch, and evolving resonance.
+
+============================================================
+H. SOUND CHARACTER MODIFIERS
+============================================================
+
+These are reusable modifiers and transformation targets. They are not automatically separate presets unless the result is designed and saved as a distinct sound.
+
+TONAL COLOR
+Warm, golden, amber, creamy, mellow, rounded, velvety, bright, brilliant, sparkling, radiant, luminous, airy, dark, shadowy, ominous, smoky, cold, icy, frozen, glacial, crystalline, neutral, transparent.
+
+SPECTRAL SHAPE
+Deep, sub-heavy, full-bodied, rich, dense, thin, hollow, nasal, focused, open, broad, narrow, fundamental-heavy, overtone-rich, harmonic, inharmonic, formant-rich, broadband, narrowband.
+
+TEXTURE & MATERIAL
+Smooth, silky, polished, glossy, matte, rough, coarse, fine-grained, powdery, sandy, fuzzy, fluffy, gritty, metallic, wooden, glassy, crystalline, liquid, viscous, elastic, porous, brittle, rigid, organic, synthetic.
+
+ATTACK & ARTICULATION
+Soft-edged, rounded, blunt, sharp, needle-like, snappy, abrupt, gradual, slow-blooming, swelling, explosive, delayed, feathered, gated, sustained, lingering, fading, dissolving, reversed, trailing.
+
+MOTION & BEHAVIOR
+Fluttering, flittering, flickering, trembling, quivering, shivering, shuddering, wobbling, warbling, rippling, undulating, oscillating, pulsing, throbbing, breathing, swelling, contracting, drifting, gliding, sweeping, spiraling, orbiting, swirling, rotating, stuttering, skipping, jittering, fragmenting, scattering, folding, melting, evolving, morphing.
+
+PITCH BEHAVIOR
+Stable, drifting, wavering, detuned, microtonal, ascending, descending, falling, rising, gliding, sliding, bending, diving, climbing, cascading, spiraling, pitch-folding, pitch-fracturing.
+
+DYNAMICS & ENERGY
+Gentle, restrained, subtle, soft, powerful, forceful, aggressive, massive, lightweight, intense, dormant, unstable, controlled, compressed, dynamic, expansive, concentrated, explosive, suspended, weightless.
+
+EMOTION & ATMOSPHERE
+Peaceful, serene, tranquil, comforting, heartfelt, bittersweet, sentimental, mysterious, enigmatic, cryptic, haunting, melancholic, sorrowful, menacing, foreboding, grand, regal, heroic, monumental, enchanted, mystical, supernatural, futuristic, nostalgic, intimate, romantic, uncanny, eerie, uplifting, triumphant.
+
+SPACE & DISTANCE
+Close, intimate, distant, vast, wide, narrow, shallow, deep, immersive, surrounding, enveloping, cavernous, cathedral-like, open, confined, dry, reverberant, diffused, focused, floating, three-dimensional, near, far, overhead, passing, orbiting.
+
+ERA & TECHNOLOGY
+Vintage, retro, antique, classic, timeless, analog, tape-like, tube-like, early digital, warm digital, 1980s/1990s digital, modern digital, futuristic, experimental, cybernetic, robotic, mechanical, artificial, organic, primitive, advanced, alien.
+
+============================================================
+I. UNIVERSAL PRESET TRANSFORMATION RECIPES
+============================================================
+
+These recipes can be applied to almost any compatible source family. They specify the audible outcome rather than a fixed DSP chain.
+
+• Warm + Dreamy — Retain the source's identity while rounding harsh edges, enriching gentle harmonics, and adding slow, soft movement.
+• Warm + Bright — Preserve high-frequency clarity while adding body, smoothness, and harmonic warmth; do not simply darken the source.
+• Dark + Lush — Increase low-mid depth and harmonic density while keeping the sound smooth and spacious.
+• Dark + Fluttering — Add restrained rapid micro-motion to a dark source without turning it into a percussion pattern.
+• Crystal + Warm — Combine a mellow body with delicate, clear upper harmonics.
+• Velvet + Wide — Smooth the source's transient and spectral edges while expanding its spatial image.
+• Liquid + Metallic — Blend fluid pitch/resonance movement with polished metallic partials.
+• Organic + Mechanical — Combine breathing, irregular micro-motion with controlled cyclical synthetic movement.
+• Frozen + Evolving — Keep the sound's broad identity suspended while subtle internal spectral details continue to move.
+• Granular + Harmonic — Scatter the source into grains while retaining a recognizable harmonic center.
+• Spectral + Dreamy — Blur and redistribute partials into a soft, evolving atmosphere.
+• Vintage + Cosmic — Add nostalgic digital or tape-like character to a spacious otherworldly source.
+• Warm + Cinematic — Build body and harmonic richness into a broad, slowly evolving dramatic sound.
+• Deep + Weightless — Keep a strong low-frequency foundation while allowing upper layers to float in a wide space.
+• Bright + Ominous — Combine luminous high harmonics with a dark underlying tonal center.
+• Soft + Massive — Create a large-scale sound with a gentle onset and broad sustain rather than a sharp impact.
+• Fluttering + Shimmering — Combine fine amplitude movement with delicate high-frequency harmonic sparkle.
+• Breathing + Granular — Make a granular texture expand and contract organically.
+• Metallic + Hollow — Emphasize resonant material character and a tubular or cavernous body.
+• Fractured + Celestial — Break a luminous harmonic field into floating spectral fragments.
+
+============================================================
+J. UNIVERSAL SOUND GENERATION & PRESET BEHAVIOR TYPES
+============================================================
+
+• Playable Instrument — Responds musically to MIDI notes, velocity, expression, and performance controls.
+• Sustained Instrument — Holds a stable or evolving tone for as long as a note is held.
+• Pad — Designed for sustained chords and layered harmonic atmosphere.
+• Lead — Designed for melodic foreground performance and expressive articulation.
+• Bass Instrument — Designed for controlled low-frequency pitch, weight, and articulation.
+• Pluck — Shorter articulated note with a defined onset and decay.
+• One-Shot Sound Effect — A triggered event with a designed start, evolution, and ending.
+• Looping Texture — A repeating sound designed to avoid obvious discontinuities.
+• Evolving Atmosphere — A sound that changes continuously over long durations.
+• Drone — A sustained tone or cluster with slow or minimal change.
+• Transition — A sound designed to connect sections, scenes, or states.
+• Rise — A sound that increases in pitch, intensity, density, or spectral brightness.
+• Fall/Downer — A sound that descends in pitch, brightness, or energy.
+• Swell — A gradual increase in level or harmonic density.
+• Passby/Flyby — A moving sound with changing level, pitch, and spatial position.
+• Generative Soundscape — A sound environment that develops through controlled variation.
+• Morphing Preset — A sound that transitions between defined sonic identities.
+• Performance Patch — A playable multi-layer setup with expression and articulation behavior.
+• Texture Capture — A sound created from a captured or imported source transformed into a new texture.
+• Hybrid Preset — A combination of multiple source identities or sound families.
+
+============================================================
+K. UNIVERSAL SOUND CATALOG TAXONOMY
+============================================================
+
+Every preset should be searchable by multiple independent tags:
+
+1. Primary family: piano, keys, organ, lead, pluck, bell, mallet, strings, brass, winds, guitar, bass, choir, pad, drone, atmosphere, SFX, granular, spectral, environmental, mechanical, creature, supernatural.
+2. Sound identity: the specific preset name and audible source character.
+3. Tonal color: warm, bright, dark, cold, neutral, golden, icy, etc.
+4. Spectral shape: deep, thin, full, hollow, dense, sparse, focused, diffuse.
+5. Texture/material: smooth, grainy, metallic, glassy, woody, liquid, organic, synthetic.
+6. Motion: fluttering, pulsing, breathing, rippling, swirling, drifting, stuttering, evolving.
+7. Pitch behavior: stable, gliding, bending, rising, falling, detuned, microtonal.
+8. Dynamics: soft, restrained, powerful, massive, swelling, fading.
+9. Emotion: peaceful, mysterious, ominous, heroic, nostalgic, melancholic, mystical.
+10. Space: close, distant, wide, cavernous, dry, reverberant, immersive.
+11. Duration: one-shot, short, sustained, loopable, endless, generative.
+12. Performance: playable, monophonic, polyphonic, chordal, expressive, MIDI-triggered.
+13. Intended use: music instrument, atmosphere, cinematic sound design, game audio, transition, interface sound, experimental texture.
+14. Source dependence: synthesized, sample-derived, user-source transform, hybrid, physically modeled.
+15. Compatibility notes: required capabilities and optional enhancements for each host synthesizer.
+
+============================================================
+L. EXPANSION POLICY
+============================================================
+
+This is a master foundation, not a claim that every possible sound has already been enumerated. The sound universe should keep expanding by adding:
+• New source identities that are audibly distinct.
+• New instrument families and playing techniques.
+• New environmental, material, spatial, and synthetic sound identities.
+• New motion behaviors and spectral transformations.
+• New combinations that produce a meaningfully different audible result.
+• New performance and generative behaviors.
+
+A preset should be accepted into the catalog only when its description communicates a distinguishable sound. A category may contain hundreds or thousands of presets, but each must have a reason to exist.
+
+The catalog is synthesizer-independent. Any synth may implement a preset using its own available synthesis methods. If a synth cannot reproduce a particular detail, it may offer the closest supported interpretation while retaining the target description and clearly marking any limitations.
+
+END OF MASTER CATALOG
